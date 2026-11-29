@@ -1,0 +1,3 @@
+# Vanguard Draft is a private, passcode-protected studio: keep it out of search engines.
+User-agent: *
+Disallow: /
